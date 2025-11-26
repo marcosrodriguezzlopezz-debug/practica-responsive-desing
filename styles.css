@@ -1,0 +1,93 @@
+body {
+  background: #000;
+  color: #AFE5C2;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 10;
+  padding: 16px 32px;
+  background: #000;
+  border-bottom: 1px solid #AFE5C2;
+}
+
+main {
+  width: 100%;
+  margin-top: 72px; /* altura del header */
+  position: relative;
+  min-height: 400px;
+}
+
+.content {
+  margin-left: 48px;
+  margin-right: 350px; /* espacio para la sidebar */
+  max-width: 600px;
+  padding-top: 40px; /* antes era 16px, aumenta este valor */
+}
+
+.sidebar {
+  position: absolute;
+  top: 137px; /* Ajusta este número al alto exacto donde termina el botón */
+  right: 48px;
+  width: 250px;
+  background: #000;
+  border: 1px solid #AFE5C2;
+  padding: 16px;
+  color: #AFE5C2;
+  font-weight: bold;
+}
+
+.sidebar ul {
+  color: #AFE5C2;
+  font-weight: normal;
+  margin-top: 8px;
+  margin-left: 0;
+  padding-left: 18px;
+}
+
+.features {
+  text-align: center;
+  margin: 48px 0 64px 0;
+}
+
+.features h2 {
+  color: #AFE5C2;
+  margin-bottom: 16px;
+}
+
+.feature {
+  margin-bottom: 18px;
+}
+
+.feature span {
+  font-size: 18px;
+}
+
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  background: #000;
+  color: #AFE5C2;
+  text-align: center;
+  padding: 12px 0;
+  border-top: 1px solid #AFE5C2;
+  z-index: 9;
+}
+
+button {
+  background: #fff;
+  color: #333;
+  border: none;
+  padding: 4px 12px;
+  border-radius: 3px;
+  font-size: 0.95em;
+  margin-top: 5px;
+}
